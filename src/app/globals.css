@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@layer base {
+  html, body { scroll-behavior: smooth; margin: 0; overflow-x: hidden; background: #f4efe7; color: #181614; font-family: "Plus Jakarta Sans", sans-serif; }
+}
+.font-serif { font-family: "Cormorant Garamond", Georgia, serif; }
